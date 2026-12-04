@@ -63,7 +63,9 @@ a:hover { text-decoration-thickness: 2px; }
 .btn svg { flex: none; }
 .btn-bmc { background: var(--gold); color: #10253f; }
 .btn-bmc:hover { background: #f0cf7e; }
-.btn-play { background: transparent; color: var(--muted); border: 2px dashed var(--border); cursor: not-allowed; }
+.btn-play { background: transparent; color: var(--gold); border: 2px solid var(--gold); }
+.btn-play:hover { background: rgba(227, 188, 94, 0.14); }
+.btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .btn-play small { display: block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.2; }
 .btn-play span { text-align: left; line-height: 1.25; }
 
