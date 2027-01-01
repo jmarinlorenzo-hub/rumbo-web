@@ -33,7 +33,7 @@
 <main id="main">
   <div class="wrap doc">
     <h1>Manual</h1>
-    <p class="lead">Este manual sigue la Ayuda que hay dentro de la app (Rumbo 1.8.3). En Rumbo, ábrela desde el menú ⋮ › Ayuda.</p>
+    <p class="lead">Este manual sigue la Ayuda que hay dentro de la app (Rumbo 1.8.4). En Rumbo, ábrela desde el menú ⋮ › Ayuda.</p>
 
     <nav class="toc" aria-label="Contenido">
       <ol>
@@ -87,7 +87,7 @@
     <p>Listas › Nuevos reúne los episodios encontrados por las actualizaciones de los últimos 7 días que no has escuchado, el más reciente arriba. Un episodio sale al escucharlo hasta el final o marcarlo como escuchado, al descargarlo con el botón Descargar (las descargas automáticas y la descarga mientras suena no cuentan), al quitarlo con ✕ (sin marcarlo) o a los 7 días. Si Nuevos se está reproduciendo de corrido, quitar episodios no corta el que suena: el siguiente sale de la lista actualizada. Vaciar deja la lista vacía (Deshacer en el aviso). Al suscribirte a un podcast entran también sus episodios de los últimos 7 días que no hayas escuchado (al importar un OPML no entra ninguno). Tras una actualización, Ver en el aviso abre esta lista.</p>
 
     <h2 id="player">Reproductor</h2>
-    <p>Controles: episodio anterior, retroceder, reproducir/pausa, avanzar, episodio siguiente (los saltos se eligen en Ajustes). Anterior y siguiente siguen la lista desde la que empezaste a escuchar, y cada episodio continúa donde lo dejaste. Toca o arrastra la barra fina de arriba del reproductor para saltar. Toca el título para abrir el episodio. Al acabar un episodio se marca como escuchado y, en modo continuo, suena el siguiente de la lista. Si quedan menos de 30 s, el episodio cuenta como escuchado. Con auriculares Bluetooth, siguiente y anterior avanzan y retroceden.</p>
+    <p>Controles: episodio anterior, retroceder, reproducir/pausa, avanzar, episodio siguiente (los saltos se eligen en Ajustes). Anterior y siguiente siguen la lista desde la que empezaste a escuchar, y cada episodio continúa donde lo dejaste. Toca o arrastra la barra fina de arriba del reproductor para saltar. Toca el título para abrir el episodio. Al acabar un episodio se marca como escuchado y, en modo continuo, suena el siguiente de la lista. Si lo pusiste desde la página de un podcast, el episodio suena solo y el reproductor se para al acabar; siguiente y anterior siguen moviéndose por los episodios de ese podcast. Si quedan menos de 30 s, el episodio cuenta como escuchado. Con auriculares Bluetooth, siguiente y anterior avanzan y retroceden.</p>
 
     <h2 id="player-options">Opciones del reproductor</h2>
     <p>Arrastra el reproductor hacia arriba, o toca ⌃ junto al título, para ver estas opciones. Se iluminan cuando están activas.</p>
@@ -96,7 +96,7 @@
       <li>Saltar silencios: acorta las pausas del audio.</li>
       <li>Refuerzo de volumen para episodios flojos: toca para +4 dB, otra vez para +8 dB y otra para quitarlo.</li>
       <li>Temporizador: detiene la reproducción tras unos minutos o al final del episodio, bajando el volumen. Mientras está activo, su botón muestra el tiempo que queda (25m) o Fin.</li>
-      <li>Continuo: al acabar un episodio suena el siguiente de la lista. Toca para cambiar el modo.</li>
+      <li>Continuo: al acabar un episodio suena el siguiente de la lista (solo si empezaste desde una lista, no desde la página de un podcast). Toca para cambiar el modo.</li>
       <li>Parar al acabar este episodio.</li>
       <li>Repetir este episodio (se marca como escuchado una sola vez).</li>
       <li>Borrar al terminar: quita la descarga de cada episodio que acabas.</li>
@@ -126,7 +126,7 @@
     <p>Los episodios descargados funcionan sin conexión. Las descargas siguen en segundo plano y continúan tras perder la conexión. Por defecto esperan a una wifi (ver Ajustes). Entonces, con datos móviles el botón Descargar pregunta antes: Descargar ahora (solo ese episodio usa datos móviles), Esperar a la wifi o Cancelar; No volver a preguntar activa Descargas manuales con datos móviles en Ajustes. Las descargas automáticas siempre esperan a la wifi. Las descargas pendientes salen arriba en Listas › Descargados con su estado (En cola de descarga, Esperando conexión, Esperando wifi o el porcentaje); ✕ cancela una. Empiezan solas cuando vuelve la conexión o la wifi.</p>
 
     <h2 id="streaming">Streaming</h2>
-    <p>También puedes reproducir episodios no descargados: al ponerlos con Reproducir suenan en streaming y a la vez empiezan a descargarse, y lo que escuchas se guarda para no descargarlo dos veces. Los que llegan por la reproducción continua o con siguiente/anterior solo suenan en streaming, sin descargarse. Con Descargar solo con wifi, con datos móviles Rumbo pregunta antes (No volver a preguntar activa Streaming con datos móviles en Ajustes); el resto de la descarga espera a la wifi. Sin conexión solo suenan los descargados. La reproducción continua incluye los no descargados solo si en ese momento se pueden reproducir en streaming; si no, los salta. Si borras la descarga del episodio del reproductor mientras está en pausa, se queda listo para streaming, o el reproductor se vacía si ya lo habías escuchado.</p>
+    <p>También puedes reproducir episodios no descargados: al ponerlos con Reproducir suenan en streaming y a la vez empiezan a descargarse, y lo que escuchas se guarda para no descargarlo dos veces. Los que llegan por la reproducción continua o con siguiente/anterior solo suenan en streaming, sin descargarse. Con Descargar solo con wifi, con datos móviles Rumbo pregunta antes (No volver a preguntar activa Streaming con datos móviles en Ajustes); el resto de la descarga espera a la wifi. Sin conexión solo suenan los descargados. La reproducción continua incluye los no descargados solo si en ese momento se pueden reproducir en streaming; si no, los salta. Si borras la descarga del episodio del reproductor, se para y se queda listo para streaming donde iba, o el reproductor se vacía si ya lo habías escuchado. Si estaba sonando desde una lista, suena el siguiente de la lista.</p>
 
     <h2 id="updates">Actualizaciones</h2>
     <p>Los feeds se revisan una vez al día a la hora elegida en Ajustes (se puede desactivar) y cuando tocas Actualizar. Los podcasts con descarga automática descargan sus episodios nuevos.</p>

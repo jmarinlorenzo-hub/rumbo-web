@@ -33,7 +33,7 @@
 <main id="main">
   <div class="wrap doc">
     <h1>Manual</h1>
-    <p class="lead">This manual follows the Help inside the app (Rumbo 1.8.3). In Rumbo, open it from the ⋮ menu › Help.</p>
+    <p class="lead">This manual follows the Help inside the app (Rumbo 1.8.4). In Rumbo, open it from the ⋮ menu › Help.</p>
 
     <nav class="toc" aria-label="Contents">
       <ol>
@@ -87,7 +87,7 @@
     <p>Playlists › New lists the episodes found by updates in the last 7 days that you have not played, newest first. An episode leaves when it is played to the end or marked as played, when you download it with the Download button (automatic downloads and the download while it plays do not count), when you remove it with ✕ (not marked as played) or after 7 days. While New plays continuously, removing episodes does not stop the one playing: the next one comes from the updated list. Clear empties the list (Undo in the message). When you subscribe to a podcast, its episodes from the last 7 days that you have not played are added too (importing an OPML file adds none). After an update, View in the message opens this list.</p>
 
     <h2 id="player">Player</h2>
-    <p>Controls: previous episode, skip back, play/pause, skip forward, next episode (the skip amounts are set in Settings). Previous and next follow the list you started playing from, and each episode continues where you left it. Tap or drag the thin bar at the top of the player to jump. Tap the title to open the episode. When an episode ends it is marked as played and, in continuous mode, the next one of the list plays. With less than 30 s left an episode counts as played. On Bluetooth headphones, next and previous skip forward and back.</p>
+    <p>Controls: previous episode, skip back, play/pause, skip forward, next episode (the skip amounts are set in Settings). Previous and next follow the list you started playing from, and each episode continues where you left it. Tap or drag the thin bar at the top of the player to jump. Tap the title to open the episode. When an episode ends it is marked as played and, in continuous mode, the next one of the list plays. Started from a podcast's page, an episode plays on its own and the player stops at its end; next and previous still move through that podcast's episodes. With less than 30 s left an episode counts as played. On Bluetooth headphones, next and previous skip forward and back.</p>
 
     <h2 id="player-options">Player options</h2>
     <p>Drag the player up, or tap ⌃ next to the title, to show these options. They light up when active.</p>
@@ -96,7 +96,7 @@
       <li>Skip silences: shortens pauses in the audio.</li>
       <li>Volume boost for quiet episodes: tap for +4 dB, again for +8 dB, again to turn it off.</li>
       <li>Sleep timer: stops playback after some minutes or at the end of the episode, fading out. While it is on, its button shows the time left (25m) or End.</li>
-      <li>Continuous: when an episode ends, the next one of the list plays. Tap to change the mode.</li>
+      <li>Continuous: when an episode ends, the next one of the list plays (only when you started from a list, not from a podcast's page). Tap to change the mode.</li>
       <li>Stop after this episode.</li>
       <li>Repeat this episode (marked as played only once).</li>
       <li>Delete after playing: removes the download of each episode you finish.</li>
@@ -126,7 +126,7 @@
     <p>Downloaded episodes work without a connection. Downloads continue in the background and resume after a lost connection. By default they wait for Wi-Fi (see Settings). Then, on mobile data the Download button asks first: Download now (only that episode uses mobile data), Wait for Wi-Fi or Cancel; Don't ask again turns on Manual downloads on mobile data in Settings. Automatic downloads always wait for Wi-Fi. Pending downloads are listed at the top of Playlists › Downloaded with their state (Queued for download, Waiting for connection, Waiting for Wi-Fi or the percentage); ✕ cancels one. They start by themselves when the connection or the Wi-Fi comes back.</p>
 
     <h2 id="streaming">Streaming</h2>
-    <p>Episodes that are not downloaded can be played too: when you start one with Play, it streams and starts downloading at the same time, and what you hear is kept so it is not downloaded twice. Episodes reached by continuous playback or next/previous are only streamed, without downloading. With Download only on Wi-Fi, on mobile data Rumbo asks first (Don't ask again turns on Streaming on mobile data in Settings); the rest of the download waits for Wi-Fi. Without a connection, only downloaded episodes play. Continuous playback includes episodes that are not downloaded only when they can be streamed at that moment; otherwise it skips them. If you delete the download of the episode in the player while it is paused, it stays ready to stream, or the player is emptied if you already heard it.</p>
+    <p>Episodes that are not downloaded can be played too: when you start one with Play, it streams and starts downloading at the same time, and what you hear is kept so it is not downloaded twice. Episodes reached by continuous playback or next/previous are only streamed, without downloading. With Download only on Wi-Fi, on mobile data Rumbo asks first (Don't ask again turns on Streaming on mobile data in Settings); the rest of the download waits for Wi-Fi. Without a connection, only downloaded episodes play. Continuous playback includes episodes that are not downloaded only when they can be streamed at that moment; otherwise it skips them. If you delete the download of the episode in the player, it stops and stays ready to stream where it was, or the player is emptied if you already heard it. If it was playing from a list, the next one of the list plays instead.</p>
 
     <h2 id="updates">Updates</h2>
     <p>Feeds are checked once a day at the time set in Settings (it can be turned off), and when you tap refresh. Podcasts with auto-download on get their new episodes downloaded.</p>
